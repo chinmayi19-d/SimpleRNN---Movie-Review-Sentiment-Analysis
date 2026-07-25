@@ -1,0 +1,15 @@
+tensorflow==2.19.0        ## used to build and Train deep learning (ANN,RNN) models
+
+pandas                    ## Used to load,organize and analyze datasets.
+
+numpy                     ## used for fast numerical calculations and array operations
+
+scikit-learn              ## used for ML algorithms, preprocessing and model evaluation.
+
+tensorboard               ## used to visualize model training, accuracy, and loss
+ 
+matplotlib                ## used to create graphs and plots
+
+streamlit                 ## used to build a simple web application for the trained model
+
+scikeras                  ## connects keras models with scikit-learn
